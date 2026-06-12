@@ -62,3 +62,9 @@ DynamoDB
 ## Conclusion
 
 The system successfully prevents duplicate student records and stores only unique entries using AWS serverless services.
+
+## Live Demo
+
+🌐 Website:
+http://diva-student-project-007.s3-website-us-east-1.amazonaws.com
+
